@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Vazir';
+  src: url(../public/Fonts/Vazirmatn-Medium.woff2);
+}
+
+* {
+  font-family: 'Vazir'
+}
